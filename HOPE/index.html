@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShutterFlow | Photographer Booking</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-grid">
+      <div>
+        <a class="brand" href="#home">ShutterFlow</a>
+      </div>
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#services">Services</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#booking">Book Now</a>
+        <a href="#testimonials">Testimonials</a>
+      </nav>
+      <button class="menu-toggle" aria-label="Toggle navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-content">
+        <div>
+          <p class="eyebrow">Online Photography Booking</p>
+          <h1>Capture Your Best Moments with a Professional Photographer</h1>
+          <p>Book your session online, choose a package, and get a custom photography experience for weddings, portraits, events, and brand shoots.</p>
+          <a class="cta-btn" href="#booking">Reserve Your Date</a>
+        </div>
+        <div class="hero-card">
+          <h2>Quick Booking</h2>
+          <p>Choose your package, pick a date, and receive instant confirmation.</p>
+          <ul>
+            <li>Expert Photographer</li>
+            <li>Custom Location Planning</li>
+            <li>Digital Gallery Delivery</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="features container" id="services">
+      <span class="section-label">Services</span>
+      <h2>Photo Sessions Crafted for Every Moment</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="feature-icon">📸</span>
+          <h3>Event Coverage</h3>
+          <p>Full event photography for weddings, parties, and corporate launches with a polished storytelling style.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">💍</span>
+          <h3>Couple Portraits</h3>
+          <p>Romantic engagement, anniversary and couple sessions that feel relaxed, authentic, and cinematic.</p>
+        </article>
+        <article class="feature-card">
+          <span class="feature-icon">🏢</span>
+          <h3>Brand Shoots</h3>
+          <p>Creative photography for businesses, social media, and product launches with striking visual storytelling.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="portfolio container" id="portfolio">
+      <div class="section-heading">
+        <span class="section-label">Portfolio</span>
+        <h2>Recent Sessions &amp; Happy Clients</h2>
+      </div>
+      <div class="portfolio-grid">
+        <div class="portfolio-item"><span>Wedding Highlights</span></div>
+        <div class="portfolio-item"><span>Portrait Glow</span></div>
+        <div class="portfolio-item"><span>Brand Story</span></div>
+      </div>
+    </section>
+
+    <section class="booking container" id="booking">
+      <div class="booking-intro">
+        <span class="section-label">Book Now</span>
+        <h2>Reserve Your Session in 3 Easy Steps</h2>
+        <p>Fill out the form and we’ll send a confirmation summary instantly.</p>
+      </div>
+      <div class="booking-grid">
+        <form class="booking-form" id="bookingForm">
+          <div class="field-group">
+            <label for="clientName">Full Name</label>
+            <input type="text" id="clientName" name="clientName" placeholder="Your full name" required />
+          </div>
+          <div class="field-group">
+            <label for="clientEmail">Email Address</label>
+            <input type="email" id="clientEmail" name="clientEmail" placeholder="you@example.com" required />
+          </div>
+          <div class="field-group">
+            <label for="sessionType">Session Type</label>
+            <select id="sessionType" name="sessionType" required>
+              <option value="Wedding">Wedding</option>
+              <option value="Portrait">Portrait</option>
+              <option value="Event">Event</option>
+              <option value="Brand">Brand Shoot</option>
+              <option value="Birthday">Birthday</option>
+              <option value="Debut">Debut</option>
+            </select>
+          </div>
+          <div class="field-group">
+            <label for="bookingDate">Preferred Date</label>
+            <input type="date" id="bookingDate" name="bookingDate" required />
+          </div>
+          <div class="field-group">
+            <label for="sessionPackage">Package</label>
+            <select id="sessionPackage" name="sessionPackage" required>
+              <option value="Starter">Starter - ₱1,500-3,000</option>
+              <option value="Classic">Classic - ₱3,000-5,000</option>
+              <option value="Premium">Premium - ₱5,000-10,000</option>
+            </select>
+          </div>
+          <div class="field-group field-group-full">
+            <label for="notes">Session Notes</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Tell us about your vision or location preferences."></textarea>
+          </div>
+          <button class="cta-btn secondary" type="submit">Confirm Booking</button>
+        </form>
+
+        <aside class="booking-summary" id="bookingSummary">
+          <h3>Booking Summary</h3>
+          <p>Select your details to preview the booking summary instantly.</p>
+          <div class="summary-card" id="summaryCard">
+            <p><strong>Name:</strong> <span id="summaryName">-</span></p>
+            <p><strong>Email:</strong> <span id="summaryEmail">-</span></p>
+            <p><strong>Session:</strong> <span id="summarySession">-</span></p>
+            <p><strong>Date:</strong> <span id="summaryDate">-</span></p>
+            <p><strong>Package:</strong> <span id="summaryPackage">-</span></p>
+            <p><strong>Cost:</strong> <span id="summaryCost">-</span></p>
+          </div>
+          <p class="summary-tip">After confirmation, you’ll receive a booking message below.</p>
+        </aside>
+      </div>
+    </section>
+
+    <section class="testimonials container" id="testimonials">
+      <span class="section-label">Testimonials</span>
+      <h2>What Clients Say</h2>
+      <div class="testimonial-grid">
+        <article class="testimonial-card">
+          <p>"ShutterFlow made our wedding day unforgettable. The photos were stunning and the booking process was easy."</p>
+          <strong>— Mia &amp; James</strong>
+        </article>
+        <article class="testimonial-card">
+          <p>"Professional, creative, and super friendly. My brand shoot looked amazing and every detail was covered."</p>
+          <strong>— Riya Patel</strong>
+        </article>
+        <article class="testimonial-card">
+          <p>"I loved the quick online booking and the preview summary. The session felt effortless and the results were gorgeous."</p>
+          <strong>— Alex Johnson</strong>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>&copy; 2026 ShutterFlow Photography. Book your session online today.</p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#booking">Book</a>
+        <a href="#portfolio">Portfolio</a>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
